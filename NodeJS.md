@@ -21,3 +21,60 @@
 Global Object คือ ฟังก์ชั่นหรือออบเจคที่สามารถเรียกจากตรงไหนก็ได้ ในโค้ดตัวอย่างแรก มี Global object ดังนี้
 * 	require คือ ฟังก์ชั่นที่ใช้เรียก library ต่างๆที่พัฒนาไว้แล้ว เทียบได้กับ C# using , Java import
 * 	console.log คือ ฟังก์ชันไว้แสดงข้อความบนหน้าจอ terminal
+
+## การติดตั้ง NodeJS
+เมื่อติดตั้งแล้วก็เปืด terminal แล้วพิมพ์ node -v ก็จะรู้ว่าติดตั้งสำเร็จหรือไม่
+
+> `node -v`
+
+> `v5.0.0`
+
+## เริ่มเขียนโปรแกรม Hello NodeJS
+1. ป้อนโค้ด ดังนี้
+
+> `const http = require('http');`
+
+> `http.createServer( (request, response) => {`
+
+>   `response.writeHead(200, {'Content-Type': 'text/plain'});`
+
+>   `response.end('Hello NodeJSn');`
+
+> `}).listen(8124);`
+
+> `console.log('Server running at http://127.0.0.1:8124/');`
+
+2. บันทีกเป็น ch1_hello.js
+
+3. เปิด terminal ลองรันดูเลย พิมพ์ node ch1_hello.js
+
+> `node ch1_hello.js`
+
+> `Server running at http://127.0.0.1:8124/`
+
+4. เปิด browser พิมพ์ url localhost:8124
+
+## อธิบายโค้ด
+
+> `const http = require('http');`
+
+เรียกใช้ http ออบเจคที่ NodeJS พัฒนาไว้แล้ว
+
+> `http.createServer( (request, response) => {`
+
+> `}).listen(8124);`
+
+สร้าง http server ขึ้นมา โดยเปิด port 8124
+
+> `response.writeHead(200, {'Content-Type': ‘text/plain'});`
+
+เพิ่ม http header 200 คือ สถานะสมบูรณ์ completed
+
+> `{'Content-Type': ‘text/plain’}`
+
+ข้อมูลใน body เป็นแบบ text
+
+> `response.end('Hello NodeJSn’);`
+
+ส่งสัญญาณให้ server รู้ว่ามี header และ body สมบูรณ์พร้อมข้อความ Hello NodeJS
+
