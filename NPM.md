@@ -16,34 +16,34 @@ NPM ย่อมาจาก Node Package Manager (โหนด แพ็คเ�
  
 Step 1: โหลด Nodejs PPA
 
-> `sudo apt-get install python-software-properties`
+`> sudo apt-get install python-software-properties`
 
-> `curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -`
+`> curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -`
 
-> `sudo apt-get install python-software-properties`
+`> sudo apt-get install python-software-properties`
 
-> `curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -`
+`> curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -`
 
 Step 2: ติดตั้ง Nodejs and NPM
 
-> `sudo apt-get install nodejs`
+`> sudo apt-get install nodejs`
 
 Step 3: ตรวดสอบ Version Node.js และ NPM 
  
-> `$ node -v`
+`> $ node -v`
 
-> `v8.2.1`
+`> v8.2.1`
 
-> `$ npm -v`
+`> $ npm -v`
 
-> `5.3.0`
+`> 5.3.0`
 
 Step 4: สร้าง Demo Web Server (Optional)
 
-> `vim http_server.js`
+`> vim http_server.js`
 
-> `node http_server.js`
+`> node http_server.js`
 
-> `node --inspect http_server.js`
+`> node --inspect http_server.js`
 
 
