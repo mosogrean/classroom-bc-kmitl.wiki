@@ -30,7 +30,7 @@ Global Object คือ ฟังก์ชั่นหรือออบเจ�
 `> v5.0.0`
 
 ## เริ่มเขียนโปรแกรม Hello NodeJS
-1. ป้อนโค้ด ดังนี้
+Step 1: ป้อนโค้ด ดังนี้
 
  `> const http = require('http');`
 
@@ -44,15 +44,15 @@ Global Object คือ ฟังก์ชั่นหรือออบเจ�
 
  `> console.log('Server running at http://127.0.0.1:8124/');`
 
-2. บันทีกเป็น ch1_hello.js
+Step 2: บันทีกเป็น ch1_hello.js
 
-3. เปิด terminal ลองรันดูเลย พิมพ์ node ch1_hello.js
+Step 3: เปิด terminal ลองรันดูเลย พิมพ์ node ch1_hello.js
 
  `> node ch1_hello.js`
 
  `> Server running at http://127.0.0.1:8124/`
 
-4. เปิด browser พิมพ์ url localhost:8124
+Step 4: เปิด browser พิมพ์ url localhost:8124
 
 ## อธิบายโค้ด
 
